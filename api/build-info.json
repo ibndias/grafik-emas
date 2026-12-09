@@ -1,13 +1,13 @@
 {
-  "built_at": "2026-12-08T08:29:09Z",
+  "built_at": "2026-12-09T07:51:28Z",
   "gold_sources": [
     "datahub.io monthly (2327)"
   ],
   "idr_sources": [
-    "frankfurter.app (7152)"
+    "frankfurter.app (7153)"
   ],
   "gold_last_date": "2026-04-30",
   "gold_rows": 8452,
-  "idr_last_date": "2026-12-07",
-  "idr_rows": 7152
+  "idr_last_date": "2026-12-08",
+  "idr_rows": 7153
 }
